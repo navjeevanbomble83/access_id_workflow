@@ -1,0 +1,16 @@
+name: manual-workflow
+on:
+  workflow-dispatch:
+    inputs:
+      environment:
+        default: dev
+        required: false
+      version:
+        required: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+             echo "ENV :- ${{ inputs.environment }}"
+             echo "VERSION :- ${{ inputs.version }}"
