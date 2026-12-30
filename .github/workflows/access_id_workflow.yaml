@@ -1,7 +1,0 @@
-name: access_id_workflow
-on: push
-jobs:
-    test:
-      runs-on: ubuntu-latest
-      steps:
-        - run: echo "The ACCESS_ID is ${{ vars.ACCESS_ID }}"
